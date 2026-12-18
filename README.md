@@ -1,274 +1,190 @@
-<h1 align="center">Hi 👋, I'm Noorul Ameen</h1>
+# Noorul Ameen
 
-<h3 align="center">
-  Aspiring Backend Engineer • Python • SQL • APIs
-</h3>
+\<h3 align="center">Aspiring Backend Engineer | Python · SQL · APIs\</h3>
 
-<p align="center">
-  <a href="https://github.com/N00RULAMEEN">
-    <img src="https://img.shields.io/github/followers/N00RULAMEEN?label=Followers&style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=N00RULAMEEN&style=for-the-badge&color=2ea44f" />
-</p>
+\<p align="center">
+&#x20; \<a href="[https://n00rulameen.me](https://n00rulameen.me)">Portfolio\</a> ·
+&#x20; \<a href="[https://github.com/N00RULAMEEN](https://github.com/N00RULAMEEN)">GitHub\</a> ·
+&#x20; \<a href="[https://linkedin.com/in/N00RULAMEEN](https://linkedin.com/in/N00RULAMEEN)">LinkedIn\</a> ·
+&#x20; \<a href="[https://medium.com/@N00RULAMEEN](https://medium.com/@N00RULAMEEN)">Medium\</a>
+\</p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=2EA3F2&center=true&vCenter=true&width=700&lines=Building+with+Python;Learning+Backend+Engineering;Exploring+APIs+%26+Databases;Learning+Authentication+%26+Security;One+project+at+a+time." />
-</p>
+\<p align="center">
+&#x20; Building software, understanding systems, and learning how things work behind the scenes.
+\</p>
 
 ---
 
-##  About Me
+## About
 
-I'm a **BCA student from India** building my way toward backend engineering.
+I'm a **BCA student at Sreenarayanaguru Open University**, working toward becoming a backend engineer.
 
-My main focus is understanding how applications work behind the scenes — from **Python and SQL** to APIs, databases, authentication, deployment, and software engineering fundamentals.
+I'm interested in understanding how software works beyond its user interface — from programming fundamentals and databases to APIs, authentication, application architecture, and deployment.
 
-I've completed **CS50 Python** and **CS50 SQL**, and I'm continuing my web-development journey through **CS50 Web Programming** and practical projects.
+My learning journey is centered around Python and backend development, with a focus on building practical applications rather than simply collecting technologies.
 
-Rather than trying to learn every framework at once, I'm focusing on building a strong foundation and gradually turning what I learn into working software.
+- Currently strengthening my programming and web fundamentals.
+- Completed CS50 Python and CS50 SQL coursework.
+- Completed HTML5 and CSS3 fundamentals.
+- Exploring backend development and REST APIs.
+- Building practical software projects.
+- Interested in authentication, application security, and system architecture.
 
-###  What I'm Working Toward
-
-*  Strong Python backend development
-*  Database design and SQL
-*  REST API development
-*  Authentication and security fundamentals
-*  Deployment and cloud fundamentals
-*  Backend architecture and system design
-*  Building useful real-world applications
-
-> **Learn → Build → Break → Fix → Improve**
+**My approach:** Learn deeply. Build practically. Improve continuously.
 
 ---
 
-##  Tech Stack
+## Technology
 
-### Core
+### Programming Languages
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=sqlite&logoColor=white" />
-</p>
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black](https://img.shields.io/badge/C-A8B9CC?style=flat-square\&logo=c\&logoColor=black)" />
+&#x20; \<img src="[https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C++-00599C?style=flat-square\&logo=cplusplus\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=flat-square\&logo=openjdk\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=sqlite&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=flat-square\&logo=sqlite\&logoColor=white)" />
+\</p>
 
-### Web Fundamentals
+### Web Technologies
 
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-</p>
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=flat-square\&logo=html5\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=flat-square\&logo=css3\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)" />
+\</p>
 
-### Tools
+### Tools & Platforms
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-</p>
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square\&logo=visualstudiocode\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square\&logo=supabase\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white](https://img.shields.io/badge/Vercel-000000?style=flat-square\&logo=vercel\&logoColor=white)" />
+\</p>
 
-### Currently Learning
+### Currently Exploring
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/REST%20APIs-222222?style=for-the-badge&logo=swagger&logoColor=white" />
-</p>
-
----
-
-##  Featured Projects
-
-###  Authentication & Security
-
-**2FA Authenticator**
-
-A desktop authenticator application focused on secure OTP-based authentication workflows.
-
-**Focus:**
-`Authentication` `TOTP` `OTP` `Security` `Desktop Application`
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/JavaScript-Learning-F7DF1E?style=flat-square&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-Learning-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)" />
+&#x20; \<img src="[https://img.shields.io/badge/FastAPI-Basic%20Experience-009688?style=flat-square&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-Basic%20Experience-009688?style=flat-square\&logo=fastapi\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Backend_Development-In%20Progress-555555?style=flat-square](https://img.shields.io/badge/Backend_Development-In%20Progress-555555?style=flat-square)" />
+\</p>
 
 ---
 
-###  Task Manager CLI
+## Selected Projects
 
-A Python command-line application for creating, managing, and tracking tasks.
+### AICLAB — Lab Management System
 
-**Built with:**
-`Python` `SQLite` `CLI`
+A computer-lab management platform designed to manage student sessions and computer availability.
+
+- Student and computer management.
+- Session tracking.
+- Centralized backend API.
+- Supabase database integration.
+- Web-based administration interface.
+
+**Technologies:** Python · Supabase · Vercel · REST APIs
+
+### 2FA Authenticator
+
+A desktop application focused on OTP-based two-factor authentication.
+
+**Areas:** TOTP · OTP · Authentication · Application Security
+
+### Task Manager CLI
+
+A command-line task management application built with Python and SQLite.
+
+**Technologies:** Python · SQLite · CLI
 
 ---
 
-###  Web & Backend Projects
+## Education & Learning
 
-I'm currently expanding my portfolio with projects focused on:
+**Bachelor of Computer Applications (BCA)**
+Sreenarayanaguru Open University, India
 
-* REST APIs
-* User authentication
-* Database-backed applications
-* Backend services
-* Deployment
-* Security fundamentals
+### Completed Learning
 
-> More projects will appear here as I turn my learning into production-style applications.
+| Course                                         | Status               |
+| ---------------------------------------------- | -------------------- |
+| CS50's Introduction to Programming with Python | Coursework completed |
+| CS50's Introduction to Databases with SQL      | Completed            |
+| Scrimba SQL Course                             | Completed            |
+| HTML5 & CSS3 Fundamentals                      | Completed            |
 
 ---
 
-##  Learning Journey
+## Backend Engineering Roadmap
+
+My long-term direction is Python backend engineering.
 
 ```text
-                    BACKEND ENGINEERING
-                           │
-                           ▼
-                 ┌──────────────────┐
-                 │      Python      │
-                 └────────┬─────────┘
-                          │
-                          ▼
-                 ┌──────────────────┐
-                 │    SQL / DBMS    │
-                 └────────┬─────────┘
-                          │
-                          ▼
-                 ┌──────────────────┐
-                 │   Web Backend    │
-                 │  Flask / APIs    │
-                 └────────┬─────────┘
-                          │
-                          ▼
-                 ┌──────────────────┐
-                 │ Authentication   │
-                 │    & Security    │
-                 └────────┬─────────┘
-                          │
-                          ▼
-                 ┌──────────────────┐
-                 │ Deployment /     │
-                 │      Cloud       │
-                 └────────┬─────────┘
-                          │
-                          ▼
-                 ┌──────────────────┐
-                 │ System Design &  │
-                 │   Architecture   │
-                 └──────────────────┘
+        PROGRAMMING FOUNDATIONS
+                  |
+                  v
+          JavaScript / HTTP
+             JSON / XML
+                  |
+                  v
+               Django
+                  |
+                  v
+       Django REST Framework
+                  |
+                  v
+              FastAPI
+                  |
+                  v
+       PostgreSQL & Databases
+                  |
+                  v
+       Authentication & Security
+                  |
+                  v
+          Testing & Deployment
+                  |
+                  v
+       Backend Architecture
+                  |
+                  v
+        REAL-WORLD PROJECTS
 ```
 
----
-
-##  Learning & Certifications
-
-<p align="center">
-  <img src="https://img.shields.io/badge/CS50P-Completed-2EA44F?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/CS50%20SQL-Completed-2EA44F?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/CS50%20Web-In%20Progress-F5A623?style=for-the-badge" />
-</p>
-
-**Current learning path**
-
-```text
-CS50 Python
-     ↓
-CS50 SQL
-     ↓
-CS50 Web
-     ↓
-Flask
-     ↓
-PostgreSQL
-     ↓
-REST APIs
-     ↓
-Authentication
-     ↓
-Deployment
-     ↓
-Backend Engineering
-```
+My goal is to develop the ability to design, build, test, and deploy reliable backend systems.
 
 ---
 
-##  Areas of Interest
+## Areas of Interest
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Backend%20Engineering-222222?style=for-the-badge&logo=serverfault&logoColor=white" />
-  <img src="https://img.shields.io/badge/Databases-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/API%20Development-6E56CF?style=for-the-badge&logo=swagger&logoColor=white" />
-  <img src="https://img.shields.io/badge/Authentication-1A1A1A?style=for-the-badge&logo=auth0&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cybersecurity-111111?style=for-the-badge&logo=kalilinux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cloud%20%26%20Deployment-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
-</p>
-
----
-
-##  GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=N00RULAMEEN&theme=github-dark-blue&hide_border=true" />
-</p>
+- Backend Engineering
+- Database Design
+- REST API Development
+- Authentication Systems
+- Application Security
+- Software Architecture
+- Cloud & Deployment
 
 ---
 
-##  Roadmap
+## GitHub Activity
 
-```text
-✅ CS50 Python
-✅ CS50 SQL
-✅ Python fundamentals
-✅ SQL fundamentals
-✅ HTML & CSS fundamentals
+\<p align="center">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=N00RULAMEEN&show_icons=true&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api?username=N00RULAMEEN\&show_icons=true\&hide_border=true\&theme=transparent)" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=N00RULAMEEN&layout=compact&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api/top-langs/?username=N00RULAMEEN\&layout=compact\&hide_border=true\&theme=transparent)" />
+\</p>
 
-🔄 CS50 Web Programming
-🔄 Backend fundamentals
-
-⬜ Flask
-⬜ PostgreSQL
-⬜ REST APIs
-⬜ Authentication systems
-⬜ Testing
-⬜ Deployment & Cloud
-⬜ FastAPI
-⬜ Backend Architecture
-⬜ System Design
-
- Goal
-   Become a strong backend engineer
-   capable of building reliable real-world systems.
-```
+\<p align="center">
+&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=N00RULAMEEN&hide_border=true&theme=transparent](https://github-readme-streak-stats.herokuapp.com/?user=N00RULAMEEN\&hide_border=true\&theme=transparent)" />
+\</p>
 
 ---
 
-##  Feel Free To Connect
+## Connect
 
-<p align="center">
-  <a href="https://github.com/N00RULAMEEN">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
+\<p align="center">   \<a href="[https://n00rulameen.me](https://n00rulameen.me)">     \<img src="[https://img.shields.io/badge/Portfolio-Visit%20Website-111111?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit%20Website-111111?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />   \</a>   \<a href="[https://github.com/N00RULAMEEN](https://github.com/N00RULAMEEN)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://linkedin.com/in/N00RULAMEEN](https://linkedin.com/in/N00RULAMEEN)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://medium.com/@N00RULAMEEN](https://medium.com/@N00RULAMEEN)">     \<img src="[https://img.shields.io/badge/Medium-Read%20My%20Articles-12100E?style=for-the-badge&logo=medium&logoColor=white](https://img.shields.io/badge/Medium-Read%20My%20Articles-12100E?style=for-the-badge\&logo=medium\&logoColor=white)" />   \</a> \</p>
 
-  <a href="https://linkedin.com/in/N00RULAMEEN">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-
-  <a href="mailto:nooru36124@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-
-  <a href="https://medium.com/@N00RULAMEEN">
-    <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" />
-  </a>
-
-  <a href="https://reddit.com/user/N00RULAMEEN">
-    <img src="https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white" />
-  </a>
-</p>
-
----
-
-<p align="center">
-  <b>Learning • Building • Improving</b>
-</p>
-
-<p align="center">
-  <sub>Building the backend skills to turn ideas into reliable software.</sub>
-</p>
+\<p align="center">   \<sub>Learning continuously. Building intentionally. Engineering for the future.\</sub> \</p>
